@@ -203,6 +203,19 @@
     .community-photo { width: min(calc(100% - 2rem), var(--max)); margin: 0 auto clamp(4.5rem, 9vw, 8rem); }
     .community-photo img { display: block; width: 100%; height: auto; border-radius: 1rem; box-shadow: 0 18px 50px rgba(13,25,50,.16); }
     .community-photo figcaption { margin-top: .75rem; color: var(--muted); font-size: .92rem; }
+    .recap { background: white; }
+    .recap-copy { max-width: 820px; margin-left: auto; font-size: 1.08rem; }
+    .recap-copy p:first-child { margin-top: 0; }
+    .recap-gallery { margin-top: 2.5rem; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem; }
+    .recap-gallery figure { min-width: 0; margin: 0; }
+    .recap-gallery figure:nth-child(-n+2) { grid-column: span 3; }
+    .recap-gallery figure:nth-child(n+3) { grid-column: span 2; }
+    .recap-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1rem; box-shadow: 0 12px 32px rgba(21,26,50,.12); }
+    .recap-gallery figure:nth-child(-n+2) img { aspect-ratio: 16 / 9; }
+    .recap-gallery figcaption { margin-top: .6rem; color: var(--muted); font-size: .9rem; }
+    .save-date { margin-top: 3rem; padding: clamp(1.5rem, 4vw, 2.5rem); background: var(--navy); color: white; }
+    .save-date p { margin: 0; }
+    .save-date strong { display: block; margin-top: .35rem; color: var(--gold); font-family: var(--display); font-size: clamp(2.2rem, 5vw, 4.5rem); line-height: .95; text-transform: uppercase; }
     .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
     .pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
     .pillar { padding: clamp(1.25rem, 3vw, 2rem); background: white; border-top: 5px solid var(--orange); }
@@ -210,7 +223,7 @@
     .help-note { margin-top: 2rem; padding: 1.5rem; border: 1px solid var(--line); }
     .sources { font-size: .9rem; overflow-wrap: anywhere; }
     @media (max-width: 1100px) and (min-width: 821px) { .nav-links { gap: .8rem; } .ways { grid-template-columns: repeat(2, minmax(0, 1fr)); } .way, .way:nth-last-child(-n+2) { grid-column: span 1; } }
-    @media (max-width: 820px) { .pillars { grid-template-columns: 1fr; } }
+    @media (max-width: 820px) { .pillars { grid-template-columns: 1fr; } .recap-copy { margin-left: 0; } .recap-gallery { grid-template-columns: 1fr 1fr; } .recap-gallery figure:nth-child(n) { grid-column: span 1; } }
 
     .routes { background: #e8e9ee; }
     .route-list { margin-left: 30%; border-top: 2px solid var(--navy); }
@@ -273,6 +286,7 @@
       .event-card { padding-inline: 1rem; }
       .timeline-row { grid-template-columns: 92px 1fr; gap: 1rem; }
       .route { grid-template-columns: 1fr; }
+      .recap-gallery { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .ribbon-track { animation: none; } .button { transition: none; } }
   </style>
@@ -284,7 +298,7 @@
       <img class="organizer-logo" src="assets/naturfreunde-ried.webp" alt="Naturfreunde Ried im Traunkreis">
       <a class="brand" href="#top" aria-label="Friedenslicht-Marathon Startseite"><img class="brand-logo" src="assets/runner-icon.png" alt=""><span>Friedenslicht-Marathon</span></a>
       <div class="nav-links" id="nav-links">
-        <a href="#warum">Warum & Spenden</a><a href="#mitmachen">Mitmachen</a><a href="#ablauf">Ablauf</a><a href="#anmeldung">Anmeldung</a><a href="#hilfe">Hilfe finden</a><a href="sponsoren.html">Sponsoren</a><a href="#kontakt">Kontakt</a>
+        <a href="#rueckblick">Rückblick 2026</a><a href="#warum">Warum & Spenden</a><a href="#mitmachen">Mitmachen</a><a href="#ablauf">Ablauf</a><a href="#anmeldung">Anmeldung</a><a href="#hilfe">Hilfe finden</a><a href="sponsoren.html">Sponsoren</a><a href="#kontakt">Kontakt</a>
       </div>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menü</button>
       <img class="organizer-logo organizer-logo--municipality" src="assets/gemeinde-ried-im-traunkreis.svg" alt="Gemeinde Ried im Traunkreis">
@@ -307,6 +321,26 @@
     </section>
 
     <div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span>Gemeinsam bewegen</span><span>Gemeinsam helfen</span><span>Gemeinsam Licht bringen</span><span>Gemeinsam bewegen</span><span>Gemeinsam helfen</span><span>Gemeinsam Licht bringen</span></div></div>
+
+    <section class="recap" id="rueckblick" aria-labelledby="rueckblick-title"><div class="section">
+      <div class="section-head"><span class="section-number">RÜCKBLICK 2026</span><h2 id="rueckblick-title">Gemeinsam dem Regen getrotzt</h2></div>
+      <div class="recap-copy">
+        <p>Fast 30 wetterfeste und hoch motivierte Läuferinnen und Läufer machten sich trotz Regen gemeinsam auf den Weg nach Ried. Beim abschließenden Lichterzug wurde die Gruppe noch einmal deutlich größer: Viele Eltern und Kinder, begleitet und organisiert vom Elternverein, kamen dazu. Auch ein Teil der angehenden Firmlinge ging den letzten Abschnitt mit uns.</p>
+        <p>Wetterbedingt fand die feierliche Übergabe des Friedenslichts heuer erstmals in der Kirche statt. Die Kinder, die leuchtenden Fackeln und Laternen und das gemeinsame Ziel machten diesen Abschluss zu etwas Besonderem.</p>
+        <p><strong>Danke an alle, die mitgelaufen, mitgeholfen und uns unterstützt haben.</strong> Unser Dank gilt dem Elternverein, den angehenden Firmlingen, dem Lobchor, unseren Helferinnen und Helfern sowie allen Spenderinnen, Spendern, Sponsoren und Partnern. Ein besonderer Dank geht an die Feuerwehren Voitsdorf und Zehndorf, die uns beim Lauf begleitet haben, und an die Feuerwehr Ried im Traunkreis, die mit den Straßensperren für die Sicherheit aller Beteiligten gesorgt hat.</p>
+        <p>Mit eurer Unterstützung konnten wir gemeinsam ein Zeichen setzen und Menschen helfen, denen es nicht so gut geht.</p>
+        <p><a class="button" href="https://photos.app.goo.gl/fhq1pTkjsTMHt2Be8" target="_blank" rel="noreferrer">Alle Bilder ansehen ↗</a></p>
+      </div>
+      <div class="recap-gallery" aria-label="Bilder vom Friedenslichtlauf 2026">
+        <figure><img src="assets/rueckblick-2026/flm-2026-lichterzug.webp" width="1568" height="882" alt="Läuferinnen und Läufer mit Fackeln auf der regennassen Straße in Ried" loading="lazy" decoding="async"><figcaption>Gemeinsam dem Regen getrotzt: der Lichterzug auf dem Weg zur Kirche.</figcaption></figure>
+        <figure><img src="assets/rueckblick-2026/flm-2026-gruppenfoto.webp" width="1568" height="882" alt="Laufgruppe und Mitglieder der Feuerwehren vor der Kirche" loading="lazy" decoding="async"><figcaption>Die Laufgruppe mit den begleitenden Feuerwehren.</figcaption></figure>
+        <figure><img src="assets/rueckblick-2026/flm-2026-bus.webp" width="1568" height="882" alt="Teilnehmende des Friedenslichtlaufs bei der gemeinsamen Busfahrt" loading="lazy" decoding="async"><figcaption>Gemeinsam unterwegs – schon die Fahrt war Teil des Erlebnisses.</figcaption></figure>
+        <figure><img src="assets/rueckblick-2026/flm-2026-licht-kinder.webp" width="1176" height="1568" alt="Kinder und Erwachsene mit Laternen beim Friedenslicht in der Kirche" loading="lazy" decoding="async"><figcaption>Kinder und Erwachsene bei der feierlichen Lichtübergabe.</figcaption></figure>
+        <figure><img src="assets/rueckblick-2026/flm-2026-lichtuebergabe.webp" width="1176" height="1568" alt="Übergabe des Friedenslichts an Kinder mit Laternen in der Kirche" loading="lazy" decoding="async"><figcaption>Das Friedenslicht wird in der Kirche weitergegeben.</figcaption></figure>
+        <figure><img src="assets/rueckblick-2026/flm-2026-dank-spender.webp" width="1176" height="1568" alt="Organisatorinnen und Organisatoren mit Friedenslicht und Spendenscheck in der Kirche" loading="lazy" decoding="async"><figcaption>Danke an alle Spenderinnen, Spender, Sponsoren und Partner.</figcaption></figure>
+      </div>
+      <aside class="save-date" aria-label="Termin 2027"><p>Save the Date</p><strong>Sonntag, 12. Dezember 2027</strong></aside>
+    </div></section>
 
     <section class="section" id="warum" aria-labelledby="warum-title">
       <div class="purpose-grid">
