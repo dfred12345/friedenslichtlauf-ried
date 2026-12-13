@@ -210,8 +210,7 @@
     .recap-gallery figure { min-width: 0; margin: 0; }
     .recap-gallery figure:nth-child(-n+2) { grid-column: span 3; }
     .recap-gallery figure:nth-child(n+3) { grid-column: span 2; }
-    .recap-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1rem; box-shadow: 0 12px 32px rgba(21,26,50,.12); }
-    .recap-gallery figure:nth-child(-n+2) img { aspect-ratio: 16 / 9; }
+    .recap-gallery img { display: block; width: 100%; height: auto; object-fit: contain; border-radius: 1rem; box-shadow: 0 12px 32px rgba(21,26,50,.12); }
     .recap-gallery figcaption { margin-top: .6rem; color: var(--muted); font-size: .9rem; }
     .save-date { margin-top: 3rem; padding: clamp(1.5rem, 4vw, 2.5rem); background: var(--navy); color: white; }
     .save-date p { margin: 0; }
